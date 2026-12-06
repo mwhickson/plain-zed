@@ -8,7 +8,8 @@
 ; Control flow and declarations
 ["if_keyword" "then_keyword" "else_keyword" "elseif_keyword"
  "select_keyword" "case_keyword" "for_keyword" "to_keyword" "step_keyword"
- "while_keyword" "return_keyword" "end_keyword" "break_keyword"] @keyword.control
+ "in_keyword" "while_keyword" "return_keyword" "end_keyword" "break_keyword"
+ "continue_keyword"] @keyword.control
 ["var_keyword" "const_keyword" "function_keyword" "struct_keyword"
  "as_keyword"] @keyword.storage
 ["and_keyword" "or_keyword"] @keyword.operator
@@ -27,7 +28,7 @@
 (function_statement return_type: (type_name) @type)
 "numeric_keyword" @type
 (property_access_expression object: (identifier) @support.class
-  (#match? @support.class "^(Console|System|List|String|Struct|Math|Random|File|Time|Decimal|Environment)$"))
+  (#match? @support.class "^(System|Console|List|String|Struct|Math|Random|File|Time|Decimal|Environment|Map|CSV|JSON|Testing|Database|Network|XML|Debugging|Log|Locale)$"))
 
 ; Operators
 [("+") ("-") ("*") ("/") ("==") ("!=") ("<") ("<=") (">") (">=") ("=")] @operator
