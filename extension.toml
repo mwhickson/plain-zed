@@ -7,5 +7,5 @@ description = "PLAIN programming language syntax support"
 
 [grammars.plain]
 repository = "https://github.com/mwhickson/plain-zed"
-rev = "417d2b084e84d9ab910a0ce6d849fe55dc814dff"
+rev = "ec1b31115ebe6e90c8dd3fec7264b69aece864cd"
 path = "tree-sitter-plain"
